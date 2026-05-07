@@ -51,14 +51,24 @@ Agile Development · DevOps · Clean Code · System Documentation
 
 ## 📊 **GitHub Analytics**
 
-<p align="left">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=abhiMBhagat&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF00&text_color=8b949e&icon_color=00FF00" height="165" /> -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiMBhagat&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF00&text_color=8b949e" height="177" />
+<p align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=abhiMBhagat&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true"
+  />
+
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiMBhagat&layout=compact&theme=chartreuse-dark&hide_border=true"
+  />
 </p>
 
-<!-- <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=abhiMBhagat&hide_border=true&background=0d1117&ring=00FF00&fire=00FF00&currStreakLabel=FFFFFF&currStreakNum=00FF00&sideLabels=8b949e&sideNums=8b949e" height="165" />
-</p> -->
+<p align="center">
+  <img
+    height="170"
+    src="https://streak-stats.demolab.com?user=abhiMBhagat&theme=chartreuse-dark&hide_border=true"
+  />
+</p>
 
 ---
 
