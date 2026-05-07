@@ -51,8 +51,8 @@ Agile Development · DevOps · Clean Code · System Documentation
 
 ## 📊 **GitHub Analytics**
 <p align="center">
-  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhiMBhagat&theme=github_dark" />
-  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhiMBhagat&theme=github_dark" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhiMBhagat&theme=github_dark" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhiMBhagat&theme=github_dark" />
 </p>
 ---
 
