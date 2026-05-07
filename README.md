@@ -50,61 +50,10 @@ Agile Development · DevOps · Clean Code · System Documentation
 ---
 
 ## 📊 **GitHub Analytics**
-<!-- GitHub Stats + Languages -->
 <p align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=abhiMBhagat&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-  />
-
-  <img
-    width="41%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiMBhagat&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
-  />
+  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhiMBhagat&theme=github_dark" />
+  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhiMBhagat&theme=github_dark" />
 </p>
-
-<!-- Streak Stats -->
-<p align="center">
-  <img
-    width="60%"
-    src="https://streak-stats.demolab.com?user=abhiMBhagat&theme=tokyonight&hide_border=true"
-  />
-</p>
-
-<!-- Contribution Graph -->
-<p align="center">
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=abhiMBhagat&theme=tokyo-night&hide_border=true"
-  />
-</p>
-
-<!-- Profile Summary Cards -->
-<p align="center">
-  <img
-    width="95%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhiMBhagat&theme=tokyonight"
-  />
-</p>
-
-<!-- Most Used Languages Detail -->
-<p align="center">
-  <img
-    width="32%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhiMBhagat&theme=tokyonight"
-  />
-
-  <img
-    width="32%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhiMBhagat&theme=tokyonight"
-  />
-
-  <img
-    width="32%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhiMBhagat&theme=tokyonight&utcOffset=5.5"
-  />
-</p>
-
 ---
 
 ## 💡 **Engineering Philosophy**
